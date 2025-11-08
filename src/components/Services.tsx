@@ -1,43 +1,43 @@
-import { Palette, Layout, Package, Smartphone, Video, Sparkles } from "lucide-react";
+import { MessageCircle, Clock, Globe, Zap, BarChart, Sparkles } from "lucide-react";
 import { motion, useInView, useSpring, useTransform } from "framer-motion";
 import { useRef } from "react";
 
 const services = [
   {
-    icon: Palette,
-    title: "Ad Strategy & Planning",
-    description: "Full‑funnel strategy, audience research, budgets, and channel mix to hit your CAC and ROAS targets",
-    benefit: "Clear growth plan"
+    icon: MessageCircle,
+    title: "Live Chat Support",
+    description: "Real-time customer engagement with trained agents who handle inquiries, resolve issues, and boost conversions instantly",
+    benefit: "Instant responses"
   },
   {
-    icon: Layout,
-    title: "Google Ads (Search/PMAX/YouTube)",
-    description: "Build and optimize Search, Performance Max, and YouTube campaigns with robust keyword and creative testing",
-    benefit: "Capture intent"
+    icon: Clock,
+    title: "24/7 Availability",
+    description: "Round-the-clock support coverage across all time zones, ensuring your customers always get help when they need it",
+    benefit: "Always online"
   },
   {
-    icon: Package,
-    title: "Meta & TikTok Ads",
-    description: "High‑performing creatives and structures across Facebook, Instagram, and TikTok with ongoing A/B testing",
-    benefit: "Scale creatives"
+    icon: Globe,
+    title: "Multilingual Support",
+    description: "Native speakers in 30+ languages providing culturally-aware support to your global customer base",
+    benefit: "Global reach"
   },
   {
-    icon: Smartphone,
-    title: "LinkedIn & X (Twitter) Ads",
-    description: "B2B targeting on LinkedIn plus trend‑aware X campaigns for awareness, traffic, and demand capture",
-    benefit: "Reach decision‑makers"
+    icon: Zap,
+    title: "Seamless Integration",
+    description: "Quick setup with your existing platforms - Shopify, WordPress, Zendesk, Intercom, and custom solutions",
+    benefit: "Easy setup"
   },
   {
-    icon: Video,
-    title: "Snapchat & Emerging Platforms",
-    description: "Expand reach with Snapchat and other paid social where your buyers spend time, tracked end‑to‑end",
-    benefit: "Unlock reach"
+    icon: BarChart,
+    title: "Analytics & Reporting",
+    description: "Detailed insights on chat volume, response times, CSAT scores, and conversion metrics with custom dashboards",
+    benefit: "Data-driven"
   },
   {
     icon: Sparkles,
-    title: "Tracking, Analytics & CRO",
-    description: "GTM/GA4, pixels, server‑side tracking, dashboards, and landing page optimization for real performance",
-    benefit: "Measure & improve"
+    title: "AI-Powered Assistance",
+    description: "Smart routing, automated responses for common queries, and AI suggestions to help agents work more efficiently",
+    benefit: "Smart automation"
   }
 ];
 
@@ -49,7 +49,7 @@ export const Services = () => {
     <motion.section 
       ref={ref}
       id="services"
-      className="relative py-8 sm:py-10 md:py-14 lg:py-16 bg-background text-foreground z-30 overflow-hidden min-h-[500px]"
+      className="relative py-8 sm:py-10 md:py-14 lg:py-16 bg-transparent text-foreground dark:text-white z-30 overflow-hidden min-h-[500px]"
       initial={{ opacity: 0, y: 50 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
       transition={{ 
@@ -60,8 +60,8 @@ export const Services = () => {
       }}
     >
       {/* Animated background elements */}
-      <div className="absolute top-10 right-5 w-64 h-64 sm:top-16 sm:right-8 sm:w-80 sm:h-80 md:top-20 md:right-10 md:w-96 md:h-96 bg-gold/5 rounded-full blur-[100px] md:blur-[120px]" />
-      <div className="absolute bottom-10 left-5 w-56 h-56 sm:bottom-16 sm:left-8 sm:w-72 sm:h-72 md:bottom-20 md:left-10 md:w-80 md:h-80 bg-gold/5 rounded-full blur-[100px] md:blur-[120px]" />
+      <div className="absolute top-10 right-5 w-64 h-64 sm:top-16 sm:right-8 sm:w-80 sm:h-80 md:top-20 md:right-10 md:w-96 md:h-96 bg-indigo-500/10 dark:bg-indigo-500/20 rounded-full blur-[100px] md:blur-[120px]" />
+      <div className="absolute bottom-10 left-5 w-56 h-56 sm:bottom-16 sm:left-8 sm:w-72 sm:h-72 md:bottom-20 md:left-10 md:w-80 md:h-80 bg-purple-500/10 dark:bg-purple-500/20 rounded-full blur-[100px] md:blur-[120px]" />
       <div className="container mx-auto px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
         <motion.div 
           className="mb-8 sm:mb-10 md:mb-12 lg:mb-16 relative z-10 text-left"
@@ -70,15 +70,15 @@ export const Services = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <span className="inline-block px-3 py-1.5 sm:px-4 sm:py-2 md:px-5 md:py-2.5 bg-gradient-to-br from-[hsl(var(--gold))] via-[hsl(var(--brand-blue))] to-[hsl(var(--gold))] text-white text-xs sm:text-sm md:text-base font-semibold rounded-full mb-3 sm:mb-4 shadow-[0_8px_24px_-6px_rgba(59,130,246,0.4)] border border-white/20 backdrop-blur-sm relative overflow-hidden">
+          <span className="inline-block px-3 py-1.5 sm:px-4 sm:py-2 md:px-5 md:py-2.5 bg-gradient-to-br from-[hsl(var(--gold))] via-[hsl(var(--brand-blue))] to-[hsl(var(--gold))] text-white text-xs sm:text-sm md:text-base font-semibold rounded-full mb-3 sm:mb-4 shadow-[0_8px_24px_-6px_rgba(20,184,166,0.4)] border border-white/20 backdrop-blur-sm relative overflow-hidden">
             <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 opacity-50"></span>
-            <span className="relative z-10">Ad Campaign Services</span>
+            <span className="relative z-10">Our Services</span>
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 text-foreground dark:text-white leading-tight tracking-tight">
-            Full-Funnel <span className="text-primary">Ad Management</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 leading-tight tracking-tight text-foreground dark:text-white">
+            Comprehensive <span className="text-indigo-600 dark:text-indigo-400">Chat Support</span> Solutions
           </h2>
           <p className="text-base sm:text-lg md:text-lg lg:text-xl text-muted-foreground max-w-3xl leading-relaxed px-2 dark:text-white/90">
-            Google, Meta, TikTok, Snapchat, LinkedIn, and X—planned, launched, and optimized with creative testing, robust tracking, and clear reporting.
+            From live chat to AI-powered automation, we provide complete customer support solutions that scale with your business.
           </p>
         </motion.div>
 
@@ -86,7 +86,7 @@ export const Services = () => {
           {services.map((service, index) => (
             <motion.div 
               key={index}
-              className="relative bg-card text-foreground dark:text-white border-2 border-[hsl(215,32%,91%)] dark:border-[hsl(250,30%,35%)]/50 p-5 sm:p-6 md:p-7 lg:p-9 xl:p-10 rounded-xl sm:rounded-2xl hover:border-[hsl(var(--gold))] dark:hover:border-[hsl(var(--gold))] hover:shadow-[0_25px_80px_-20px_hsl(217_91%_60%/0.25)] dark:hover:shadow-[0_25px_80px_-20px_rgba(0,0,0,0.4)] transition-all duration-700 group overflow-hidden"
+              className="group relative bg-white/70 dark:bg-indigo-950/40 backdrop-blur-sm border border-slate-200 dark:border-indigo-800/30 text-foreground dark:text-white rounded-xl sm:rounded-2xl p-5 sm:p-6 md:p-8 hover:border-indigo-500 dark:hover:border-indigo-600 hover:shadow-[0_12px_35px_-10px_rgba(2,6,23,0.15)] dark:hover:shadow-[0_20px_60px_-15px_rgba(99,102,241,0.4),0_0_30px_rgba(99,102,241,0.2)] transition-all duration-300 hover:-translate-y-2 overflow-hidden"
               initial={{ opacity: 0, y: 60, scale: 0.9 }}
               animate={isInView ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 60, scale: 0.9 }}
               transition={{ 

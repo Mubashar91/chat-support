@@ -18,75 +18,75 @@ interface BlogPost {
 const blogPosts: BlogPost[] = [
   {
     id: 1,
-    title: "PMAX + Search: Structuring Google Ads for Scale",
-    excerpt: "When to split Search vs PMAX, asset group strategy, and how to read signals for profitable expansion.",
+    title: "10 Best Practices for Live Chat Customer Support",
+    excerpt: "Master the art of real-time customer engagement with proven strategies that boost satisfaction and conversions.",
     content: `
-      <h2>Playbook</h2>
+      <h2>Key Strategies</h2>
       <ul>
-        <li>Search for proven intent; PMAX to expand</li>
-        <li>Asset groups by theme and audience</li>
-        <li>Feed hygiene and creative variants</li>
-        <li>Budget guardrails and query control</li>
+        <li>Respond within 30 seconds for optimal engagement</li>
+        <li>Use personalization and customer name</li>
+        <li>Provide proactive chat invitations</li>
+        <li>Maintain consistent brand voice</li>
       </ul>
     `,
-    author: "Growth Team",
+    author: "Support Team",
     date: "October 15, 2025",
     readTime: "7 min read",
-    category: "Google Ads",
-    image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=800&auto=format&fit=crop&q=80"
+    category: "Best Practices",
+    image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&auto=format&fit=crop&q=80"
   },
   {
     id: 2,
-    title: "Meta Creative Testing: From Hook to Hold",
-    excerpt: "A framework for testing angles, hooks, formats, and iterations to reduce CPA and raise ROAS.",
+    title: "How AI-Powered Chat Improves Response Times by 60%",
+    excerpt: "Discover how intelligent routing and AI assistance help support teams handle more conversations efficiently.",
     content: `
-      <h2>What to Test</h2>
+      <h2>AI Benefits</h2>
       <ul>
-        <li>Angles, hooks, formats, CTAs</li>
-        <li>UGC vs polished creative</li>
-        <li>Thumbstop and retention checkpoints</li>
-        <li>Audience and placement mixes</li>
+        <li>Smart routing to right agents</li>
+        <li>Automated responses for common queries</li>
+        <li>Sentiment analysis for priority handling</li>
+        <li>Real-time translation for global support</li>
       </ul>
     `,
-    author: "Paid Social",
+    author: "Tech Insights",
     date: "October 8, 2025",
     readTime: "6 min read",
-    category: "Meta Ads",
-    image: "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=800&auto=format&fit=crop&q=80"
+    category: "Technology",
+    image: "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&auto=format&fit=crop&q=80"
   },
   {
     id: 3,
-    title: "TikTok Ads: Creative that Converts (Without Looking Like Ads)",
-    excerpt: "Native-feel content, trend alignment, and the first 3 seconds that make or break performance.",
+    title: "Multilingual Support: Breaking Language Barriers",
+    excerpt: "Learn how offering support in 30+ languages transforms customer experience and expands your global reach.",
     content: `
-      <h2>Guidelines</h2>
+      <h2>Global Strategy</h2>
       <ul>
-        <li>Native pacing and pattern interrupts</li>
-        <li>Hook in 2s, payoff in 6–8s</li>
-        <li>Product demo + social proof</li>
-        <li>Iterate weekly from learnings</li>
+        <li>Native speakers for authentic communication</li>
+        <li>Cultural awareness training</li>
+        <li>24/7 coverage across time zones</li>
+        <li>Localized knowledge bases</li>
       </ul>
     `,
-    author: "Creative Lab",
+    author: "Global Team",
     date: "September 28, 2025",
     readTime: "5 min read",
-    category: "TikTok",
-    image: "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2?w=800&auto=format&fit=crop&q=80"
+    category: "Multilingual",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&auto=format&fit=crop&q=80"
   },
   {
     id: 4,
-    title: "Attribution in 2025: GA4, Pixels, and Server‑Side GTM",
-    excerpt: "How to reconcile platform numbers with GA4 and set up durable tracking that decision‑makers trust.",
+    title: "Measuring Chat Support Success: Key Metrics That Matter",
+    excerpt: "Track CSAT, response times, resolution rates, and conversion metrics to optimize your support strategy.",
     content: `
-      <h2>Stack</h2>
+      <h2>Essential Metrics</h2>
       <ul>
-        <li>GA4 events and conversions</li>
-        <li>Pixel hygiene across platforms</li>
-        <li>Server‑side GTM and deduplication</li>
-        <li>Looker Studio ROAS dashboards</li>
+        <li>Customer Satisfaction Score (CSAT)</li>
+        <li>First Response Time (FRT)</li>
+        <li>Chat-to-conversion rate</li>
+        <li>Agent productivity and utilization</li>
       </ul>
     `,
-    author: "Analytics",
+    author: "Analytics Team",
     date: "September 15, 2025",
     readTime: "8 min read",
     category: "Analytics",
@@ -94,41 +94,41 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: 5,
-    title: "LinkedIn + X for B2B: Demand Capture and Creation",
-    excerpt: "Account targeting, creative formats that click, and how to pair with Search to lower blended CAC.",
+    title: "From Reactive to Proactive: Next-Gen Chat Support",
+    excerpt: "Transform your support from answering questions to anticipating needs and driving customer success.",
     content: `
-      <h2>Combos</h2>
+      <h2>Proactive Approach</h2>
       <ul>
-        <li>ABM audiences and exclusions</li>
-        <li>Thought leadership vs direct response</li>
-        <li>Retargeting and sequence design</li>
-        <li>Sync with Search and CRO</li>
+        <li>Trigger-based chat invitations</li>
+        <li>Predictive customer needs analysis</li>
+        <li>Personalized product recommendations</li>
+        <li>Follow-up sequences for engagement</li>
       </ul>
     `,
-    author: "B2B Team",
+    author: "Strategy Team",
     date: "August 30, 2025",
     readTime: "9 min read",
-    category: "LinkedIn & X",
+    category: "Strategy",
     image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&auto=format&fit=crop&q=80"
   },
   {
     id: 6,
-    title: "Snapchat and Emerging Channels: Finding Incremental ROAS",
-    excerpt: "Where Snapchat fits, how to measure incrementality, and when to scale or pause.",
+    title: "Integrating Chat Support with Your E-commerce Platform",
+    excerpt: "Seamless integration with Shopify, WooCommerce, and custom platforms to boost conversions.",
     content: `
-      <h2>Checklist</h2>
+      <h2>Integration Guide</h2>
       <ul>
-        <li>Audience fit and creative style</li>
-        <li>Event mapping and goals</li>
-        <li>Holdout tests and lift studies</li>
-        <li>Budget caps and kill rules</li>
+        <li>One-click platform integrations</li>
+        <li>Real-time order tracking access</li>
+        <li>Customer history synchronization</li>
+        <li>Automated handoffs to human agents</li>
       </ul>
     `,
-    author: "Media Team",
+    author: "Tech Team",
     date: "August 12, 2025",
     readTime: "8 min read",
-    category: "Snapchat",
-    image: "https://images.unsplash.com/photo-1551033406-611cf9a28f67?w=800&auto=format&fit=crop&q=80"
+    category: "Integration",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80"
   }
 ];
 
@@ -138,7 +138,7 @@ export const Blog = () => {
   return (
     <motion.section
       id="blog"
-      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-background overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-transparent text-foreground dark:text-white overflow-hidden"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -154,13 +154,13 @@ export const Blog = () => {
           transition={{ duration: 0.6 }}
         >
           <span className="inline-block px-3 sm:px-4 py-1.5 sm:py-2 bg-gradient-to-br from-[hsl(var(--gold))] via-[hsl(var(--brand-blue))] to-[hsl(var(--gold))] text-white text-xs sm:text-sm font-semibold rounded-full mb-3 sm:mb-4">
-            Performance Insights
+            Expert Insights
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-3 sm:mb-4 text-[hsl(222,47%,11%)] dark:text-foreground">
-            Blog & <span className="bg-gradient-to-r from-[hsl(var(--brand-blue))] to-[hsl(var(--brand-blue))] bg-clip-text text-transparent">Ad Playbooks</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-3 sm:mb-4 text-foreground dark:text-white">
+            Latest <span className="text-indigo-600 dark:text-indigo-400">Chat Support</span> Insights
           </h2>
-          <p className="text-sm sm:text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl leading-relaxed">
-            Multi‑platform ad strategies, creative frameworks, tracking setups, and reporting that drive ROAS across Google, Meta, TikTok, Snapchat, LinkedIn, and X.
+          <p className="text-sm sm:text-base md:text-lg lg:text-xl text-muted-foreground dark:text-indigo-200 max-w-3xl leading-relaxed">
+            Best practices, strategies, and insights to help you deliver exceptional customer experiences through live chat support.
           </p>
         </motion.div>
 
@@ -181,7 +181,7 @@ export const Blog = () => {
                   stiffness: 100,
                   damping: 20
                 }}
-                className="group relative bg-card/80 backdrop-blur-sm border border-[hsl(215,32%,91%)] dark:border-border/40 rounded-2xl overflow-hidden hover:border-[hsl(var(--gold))]/60 dark:hover:border-[hsl(var(--gold))]/60 hover:shadow-[0_30px_80px_-20px_hsl(217_91%_60%/0.35),0_0_40px_hsl(217_91%_60%/0.15)] dark:hover:shadow-[0_30px_80px_-20px_rgba(59,130,246,0.3),0_0_40px_rgba(59,130,246,0.1)] transition-all duration-300 cursor-pointer w-full flex flex-col hover:-translate-y-2"
+                className="group relative bg-white dark:bg-indigo-950/40 border border-slate-200 dark:border-indigo-800/30 text-foreground dark:text-white rounded-2xl overflow-hidden hover:border-indigo-500 dark:hover:border-indigo-600 hover:shadow-[0_12px_35px_-10px_rgba(2,6,23,0.15)] dark:hover:shadow-[0_30px_80px_-20px_rgba(99,102,241,0.4),0_0_40px_rgba(99,102,241,0.2)] transition-all duration-300 cursor-pointer w-full flex flex-col hover:-translate-y-2"
                 onClick={() => navigate(`/blog/${post.id}`)}
                 whileHover={{ 
                   y: -6, 
@@ -209,7 +209,7 @@ export const Blog = () => {
                   {/* Subtle image gradient for legibility */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
                   <div className="absolute top-3 left-3 sm:top-4 sm:left-4">
-                    <span className="px-2.5 py-1 sm:px-3 backdrop-blur-[2px] bg-card/90 dark:bg-[hsl(var(--gold))] text-[hsl(222,47%,20%)] dark:text-white text-[10px] sm:text-xs font-bold rounded-full shadow-sm">
+                    <span className="px-2.5 py-1 sm:px-3 bg-card dark:bg-[hsl(var(--gold))] text-[hsl(222,47%,20%)] dark:text-white text-[10px] sm:text-xs font-bold rounded-full shadow-sm border border-slate-200/60 dark:border-transparent">
                       {post.category}
                     </span>
                   </div>

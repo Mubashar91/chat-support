@@ -148,32 +148,32 @@ const CaseStudyDetail = () => {
             </div>
 
             {/* Enhanced CTA Section */}
-            <div className="relative bg-gradient-to-br from-gold/10 via-gold/5 to-transparent border-2 border-gold/30 rounded-2xl p-8 sm:p-10 md:p-12 overflow-hidden">
+            <div className="relative bg-white dark:bg-indigo-950/80 border border-slate-200 dark:border-indigo-800/50 rounded-2xl p-8 sm:p-10 md:p-12 overflow-hidden">
               {/* Decorative elements */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-gold/10 rounded-full blur-3xl" />
               <div className="absolute bottom-0 left-0 w-32 h-32 bg-gold/10 rounded-full blur-3xl" />
               
               <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold/20 border border-gold/40 rounded-full mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-gold" />
-                  <span className="text-xs font-bold text-gold">Success Awaits</span>
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 border border-slate-200 rounded-full mb-4 dark:bg-gold/20 dark:border-gold/40">
+                  <CheckCircle2 className="w-4 h-4 text-[hsl(var(--brand-blue))] dark:text-gold" />
+                  <span className="text-xs font-bold text-[hsl(var(--brand-blue))] dark:text-gold">Success Awaits</span>
                 </div>
                 
-                <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-foreground">
+                <h3 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 text-[hsl(var(--heading-color))] dark:text-white tracking-tight">
                   Ready to Achieve{" "}
                   <span className="bg-gradient-to-r from-[hsl(var(--brand-blue))] via-[hsl(var(--brand-blue))] to-[hsl(var(--brand-blue))] bg-clip-text text-transparent">
                     Similar Results?
                   </span>
                 </h3>
                 
-                <p className="text-base sm:text-lg text-muted-foreground mb-6 max-w-2xl leading-relaxed">
-                  Book a <span className="text-gold font-semibold">free 15-minute consultation</span> and discover how we can help you reduce costs and scale your operations.
+                <p className="text-base sm:text-lg text-foreground dark:text-card-foreground/80 mb-6 max-w-2xl leading-relaxed">
+                  Book a <span className="text-[hsl(var(--brand-blue))] dark:text-gold font-semibold">free 15-minute consultation</span> and discover how we can help you reduce costs and scale your operations.
                 </p>
                 
                 <div className="flex flex-col sm:flex-row items-start gap-3">
                   <button
                     onClick={() => navigate('/book-meeting')}
-                    className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-gold to-yellow-600 hover:from-yellow-600 hover:to-gold text-black font-bold rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2"
+                    className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[hsl(217,91%,60%)] to-[hsl(220,90%,60%)] hover:from-[hsl(217,91%,65%)] hover:to-[hsl(220,95%,65%)] text-white font-bold rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105 flex items-center justify-center gap-2 border-0"
                   >
                     <span>Book Free Consultation</span>
                     <ArrowLeft className="w-4 h-4 rotate-180" />
@@ -181,7 +181,7 @@ const CaseStudyDetail = () => {
                   
                   <button
                     onClick={() => navigate('/')}
-                    className="w-full sm:w-auto px-8 py-4 bg-gold/10 text-gold border-2 border-gold/30 hover:bg-gold/20 font-semibold rounded-xl transition-all duration-300"
+                    className="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 font-semibold rounded-xl transition-all duration-300 dark:bg-gold/10 dark:text-gold dark:border-gold/30 dark:hover:bg-gold/20"
                   >
                     View All Case Studies
                   </button>

@@ -15,7 +15,7 @@ const queryClient = new QueryClient();
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
-    <ThemeProvider defaultTheme="system" storageKey="lux-va-theme">
+    <ThemeProvider defaultTheme="light" storageKey="lux-va-theme">
       <DesignTokensProvider>
         <TooltipProvider>
           <Toaster />
@@ -39,3 +39,4 @@ const App = () => (
 );
 
 export default App;
+

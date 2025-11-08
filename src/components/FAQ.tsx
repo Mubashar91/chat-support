@@ -42,7 +42,7 @@ export const FAQ = () => {
   return (
     <motion.section 
       id="faq"
-      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-gradient-to-b from-background via-muted/10 to-background z-80 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-transparent text-foreground dark:text-white z-80 overflow-hidden"
       initial={{ opacity: 0, y: 200 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
@@ -102,7 +102,7 @@ export const FAQ = () => {
                 >
                   <AccordionItem 
                     value={`item-${index}`}
-                    className="group bg-card/60 backdrop-blur-sm border border-[hsl(215,32%,91%)] dark:border-border/40 rounded-xl sm:rounded-2xl px-4 sm:px-6 md:px-8 hover:border-[hsl(var(--gold))]/60 dark:hover:border-[hsl(var(--gold))]/60 hover:shadow-[0_10px_30px_-5px_hsl(217_91%_60%/0.2)] dark:hover:shadow-[0_10px_30px_-5px_rgba(59,130,246,0.15)] transition-all duration-300 data-[state=open]:border-[hsl(var(--gold))]/70 dark:data-[state=open]:border-[hsl(var(--gold))]/70 data-[state=open]:shadow-[0_15px_40px_-5px_hsl(217_91%_60%/0.25),0_0_20px_hsl(217_91%_60%/0.1)] dark:data-[state=open]:shadow-[0_15px_40px_-5px_rgba(59,130,246,0.2),0_0_20px_rgba(59,130,246,0.08)]"
+                    className="group bg-white dark:bg-indigo-950/40 border border-slate-200 dark:border-indigo-800/30 text-foreground dark:text-white rounded-xl sm:rounded-2xl px-4 sm:px-6 md:px-8 hover:border-indigo-500 dark:hover:border-indigo-600 hover:shadow-[0_12px_35px_-10px_rgba(2,6,23,0.15)] dark:hover:shadow-[0_10px_30px_-5px_rgba(99,102,241,0.3)] transition-all duration-300 data-[state=open]:border-indigo-500 dark:data-[state=open]:border-indigo-600 data-[state=open]:shadow-[0_15px_40px_-5px_rgba(2,6,23,0.15)] dark:data-[state=open]:shadow-[0_15px_40px_-5px_rgba(99,102,241,0.4),0_0_20px_rgba(99,102,241,0.2)]"
                   >
                     <AccordionTrigger className="text-left text-base sm:text-lg md:text-xl font-semibold text-[hsl(var(--gold))] dark:text-[hsl(var(--gold))] py-5 sm:py-6 hover:no-underline group-hover:text-[hsl(var(--gold))] dark:group-hover:text-[hsl(var(--gold))] transition-colors">
                       <span className="flex items-start gap-3">
@@ -129,32 +129,32 @@ export const FAQ = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
           >
-            <div className="p-5 sm:p-6 bg-card border-2 border-[hsl(215,32%,91%)] dark:border-border/50 rounded-xl sm:rounded-2xl group hover:border-[hsl(var(--gold))] dark:hover:border-[hsl(var(--gold))] transition-all duration-300">
+            <div className="p-5 sm:p-6 bg-white border border-slate-200 dark:bg-indigo-950/40 dark:border-indigo-800/30 rounded-xl sm:rounded-2xl group hover:border-indigo-600 dark:hover:border-indigo-600 transition-all duration-300">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 p-3 bg-[hsl(220,100%,98%)] dark:bg-card rounded-xl group-hover:bg-[hsl(220,95%,97%)] dark:group-hover:bg-card/70 transition-colors">
-                  <Shield className="w-6 h-6 text-[hsl(217,91%,65%)] dark:text-[hsl(217,91%,75%)]" />
+                <div className="flex-shrink-0 p-3 bg-blue-50 dark:bg-indigo-900/40 rounded-xl group-hover:bg-blue-100 dark:group-hover:bg-indigo-900/60 transition-colors">
+                  <Shield className="w-6 h-6 text-blue-500 dark:text-indigo-300" />
                 </div>
                 <div>
                   <h3 className="text-base sm:text-lg font-bold text-foreground dark:text-white mb-1.5">
                     Tracking Integrity & Compliance
                   </h3>
-                  <p className="text-sm text-muted-foreground dark:text-card-foreground/80 leading-relaxed">
+                  <p className="text-sm text-muted-foreground dark:text-indigo-200 leading-relaxed">
                     Pixel hygiene, GA4 events, consent modes, and optional server‑side GTM to preserve accuracy and privacy.
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="p-5 sm:p-6 bg-card border-2 border-[hsl(215,32%,91%)] dark:border-border/50 rounded-xl sm:rounded-2xl group hover:border-[hsl(var(--gold))] dark:hover:border-[hsl(var(--gold))] transition-all duration-300">
+            <div className="p-5 sm:p-6 bg-white border border-slate-200 dark:bg-indigo-950/40 dark:border-indigo-800/30 rounded-xl sm:rounded-2xl group hover:border-indigo-600 dark:hover:border-indigo-600 transition-all duration-300">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 p-3 bg-[hsl(220,100%,98%)] dark:bg-card rounded-xl group-hover:bg-[hsl(220,95%,97%)] dark:group-hover:bg-card/70 transition-colors">
-                  <Zap className="w-6 h-6 text-[hsl(217,91%,65%)] dark:text-[hsl(217,91%,75%)]" />
+                <div className="flex-shrink-0 p-3 bg-blue-50 dark:bg-indigo-900/40 rounded-xl group-hover:bg-blue-100 dark:group-hover:bg-indigo-900/60 transition-colors">
+                  <Zap className="w-6 h-6 text-blue-500 dark:text-indigo-300" />
                 </div>
                 <div>
                   <h3 className="text-base sm:text-lg font-bold text-foreground dark:text-white mb-1.5">
                     Full‑Funnel Ad Management
                   </h3>
-                  <p className="text-sm text-muted-foreground dark:text-card-foreground/80 leading-relaxed">
+                  <p className="text-sm text-muted-foreground dark:text-indigo-200 leading-relaxed">
                     Strategy • Creatives • Launch • Optimization • Reporting • Budget Scaling
                   </p>
                 </div>
@@ -164,7 +164,7 @@ export const FAQ = () => {
 
           {/* Still have questions CTA */}
           <motion.div 
-            className="mt-8 sm:mt-10 md:mt-12 p-6 sm:p-8 bg-card border-2 border-[hsl(215,32%,91%)] dark:border-border/50 rounded-xl sm:rounded-2xl text-center"
+            className="mt-8 sm:mt-10 md:mt-12 p-6 sm:p-8 bg-white border border-slate-200 dark:bg-indigo-950/40 dark:border-indigo-800/30 rounded-xl sm:rounded-2xl text-center"
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}

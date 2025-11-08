@@ -14,55 +14,56 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Light Mode - Blueish & Pinkish Theme */
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
+    /* Light Mode - Modern Indigo, Purple & Slate Theme */
+    --background: 220 20% 97%;
+    --foreground: 220 30% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 220 30% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 220 30% 12%;
 
-    --primary: 217 91% 60%; /* Professional blue */
+    --primary: 217 91% 60%; /* Bright indigo blue */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 80% 60%; /* Blue secondary */
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 271 76% 53%; /* Rich purple */
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 210 12% 95%;
-    --muted-foreground: 210 10% 45%;
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 20% 36%;
 
-    --accent: 210 80% 60%; /* Blue accent */
-    --accent-foreground: 222 47% 11%;
+    --accent: 217 91% 60%; /* Indigo accent */
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
+    --border: 220 20% 88%;
+    --input: 220 20% 92%;
     --ring: 217 91% 60%;
 
     --radius: 0.5rem;
 
-    /* Custom tokens for blueish theme */
-    --gold: 217 91% 60%; /* Blue as primary */
-    --gold-dark: 221 83% 53%; /* Darker blue */
-    --gold-light: 217 92% 75%; /* Lighter blue */
-    --brand-blue: 210 80% 60%; /* Blue as secondary */
+    /* Custom tokens for modern theme */
+    --gold: 217 91% 60%; /* Bright indigo as primary */
+    --gold-dark: 217 91% 50%; /* Darker indigo */
+    --gold-light: 217 91% 70%; /* Lighter indigo */
+    --brand-blue: 271 76% 53%; /* Purple as secondary */
 
-    /* Simple Gradients */
-    --gradient-gold: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(210 80% 60%) 100%);
-    --gradient-dark: linear-gradient(180deg, hsl(222, 47%, 11%) 0%, hsl(222, 47%, 15%) 100%);
-    --gradient-light: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    /* Modern gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(271 76% 53%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(220, 30%, 10%) 0%, hsl(220, 30%, 14%) 100%);
+    --gradient-light: linear-gradient(180deg, hsl(220 20% 97%) 0%, hsl(220 18% 95%) 100%);
+    --gradient-chat: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(271 76% 53%) 50%, hsl(217 91% 60%) 100%);
 
-    /* Simple Shadows */
-    --shadow-gold: 0 10px 40px -10px hsl(217 91% 60% / 0.25);
-    --shadow-gold-lg: 0 25px 80px -20px hsl(217 91% 60% / 0.35);
-    --shadow-elegant: 0 20px 60px -15px hsl(215 25% 21% / 0.3);
-    --shadow-brutal: 8px 8px 0px hsl(217 91% 60%);
+    /* Modern shadows */
+    --shadow-gold: 0 10px 40px -10px hsl(217 91% 60% / 0.3);
+    --shadow-gold-lg: 0 25px 80px -20px hsl(217 91% 60% / 0.4);
+    --shadow-elegant: 0 20px 60px -15px hsl(220 30% 20% / 0.25);
+    --shadow-chat: 0 8px 32px -8px hsl(217 91% 60% / 0.2);
 
-    /* Transitions - Ultra smooth */
+    /* Ultra smooth transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-spring: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
     --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
@@ -71,71 +72,78 @@ All colors MUST be HSL.
     --transition-premium: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 222 47% 11%;
-    --sidebar-primary: 217 91% 60%;
+    --sidebar-foreground: 220 30% 12%;
+    --sidebar-primary: 210 100% 45%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 210 80% 90%;
-    --sidebar-accent-foreground: 222 47% 11%;
-    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-accent: 210 100% 92%;
+    --sidebar-accent-foreground: 220 30% 12%;
+    --sidebar-border: 220 20% 88%;
     --sidebar-ring: 217 91% 60%;
 
-    /* Typographic + layout tokens */
-    --heading-color: 222 47% 12%;
+    /* Varied heading colors for visual interest */
+    --heading-color: 220 40% 10%;
+    --heading-color-blue: 217 91% 60%; /* Indigo blue headings */
+    --heading-color-purple: 271 76% 53%; /* Purple headings */
     --heading-size: 1.5rem;
     --side-padding: 1.5rem;
   }
 
   .dark {
-    /* Dark Mode - Blueish & Pinkish Theme */
-    --background: 330 15% 12%;
+    /* Dark Mode - Modern Indigo, Purple & Slate Theme */
+    --background: 220 45% 14%;
     --foreground: 0 0% 98%;
 
-    --card: 330 15% 14%;
+    --card: 220 30% 11%;
     --card-foreground: 0 0% 98%;
 
-    --popover: 330 15% 12%;
+    --popover: 220 30% 8%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 217 91% 60%; /* Blue primary */
-    --primary-foreground: 0 0% 98%;
+    --primary: 217 91% 65%; /* Brighter indigo for dark mode */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 80% 60%; /* Blue secondary */
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 271 76% 60%; /* Lighter purple for dark mode */
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 210 12% 95%;
-    --muted-foreground: 210 10% 45%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 15% 72%;
 
-    --accent: 210 80% 90%; /* Light blue accent */
-    --accent-foreground: 0 0% 98%;
+    --accent: 217 91% 65%; /* Bright indigo accent */
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 330 15% 25%;
-    --input: 330 15% 25%;
-    --ring: 217 91% 60%;
+    --border: 220 20% 20%;
+    --input: 220 20% 18%;
+    --ring: 217 91% 65%;
 
-    /* Simple Dark Gradients */
-    --gradient-dark: linear-gradient(180deg, hsl(330, 15%, 12%) 0%, hsl(330, 15%, 15%) 100%);
+    /* Dark mode gradients */
+    --gradient-dark: linear-gradient(180deg, hsl(220 45% 16%) 0%, hsl(220 40% 12%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(217 91% 65%) 0%, hsl(271 76% 60%) 100%);
+    --gradient-chat: linear-gradient(135deg, hsl(217 91% 65%) 0%, hsl(271 76% 60%) 50%, hsl(217 91% 65%) 100%);
 
-    /* Simple Shadows for Dark Mode */
-    --shadow-elegant: 0 20px 60px -15px hsl(330 15% 25% / 0.4);
+    /* Dark mode shadows */
+    --shadow-elegant: 0 20px 60px -15px hsl(220 30% 6% / 0.6);
+    --shadow-gold: 0 10px 40px -10px hsl(217 91% 65% / 0.4);
+    --shadow-gold-lg: 0 25px 80px -20px hsl(217 91% 65% / 0.5);
+    --shadow-chat: 0 8px 32px -8px hsl(217 91% 65% / 0.3);
 
-    --sidebar-background: 330 15% 12%;
+    --sidebar-background: 220 30% 8%;
     --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 217 91% 60%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 210 80% 60%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 330 15% 25%;
-    --sidebar-ring: 217 91% 60%;
+    --sidebar-primary: 217 91% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 271 76% 60%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 217 91% 65%;
 
+    /* Varied heading colors for dark mode */
     --heading-color: 0 0% 98%;
-    --brand-blue: 210 80% 60%; /* Blue as brand accent */
-    --gold: 217 91% 60%; /* Blue as primary */
-
-    /* Dark gradient */
-    --gradient-dark: linear-gradient(180deg, hsl(330, 15%, 12%) 0%, hsl(330, 15%, 15%) 100%);
+    --heading-color-blue: 217 91% 70%; /* Bright indigo headings */
+    --heading-color-purple: 271 76% 70%; /* Bright purple headings */
+    --brand-blue: 271 76% 60%; /* Purple as brand accent */
+    --gold: 217 91% 65%; /* Indigo as primary */
   }
 }
 
@@ -174,6 +182,36 @@ All colors MUST be HSL.
     font-weight: 700;
   }
 
+  /* Varied heading colors for visual interest */
+  .heading-indigo {
+    color: hsl(217, 91%, 60%) !important;
+  }
+
+  .heading-purple {
+    color: hsl(271, 76%, 53%) !important;
+  }
+
+  .heading-gradient {
+    background: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(271, 76%, 53%) 50%, hsl(217, 91%, 60%) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .heading-blue {
+    background: linear-gradient(135deg, hsl(217, 91%, 70%) 0%, hsl(217, 91%, 60%) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .heading-purple-gradient {
+    background: linear-gradient(135deg, hsl(271, 76%, 60%) 0%, hsl(271, 76%, 50%) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
   p {
     line-height: 1.7;
   }
@@ -183,13 +221,13 @@ All colors MUST be HSL.
     color-scheme: dark;
   }
 
-  /* Simple Background Styling */
+  /* Modern Background Styling for Chat Support */
   .dark {
-    background: hsl(330, 15%, 12%);
+    background: hsl(220, 30%, 8%);
   }
 
   .dark body {
-    background: hsl(330, 15%, 12%);
+    background: hsl(220, 30%, 8%);
   }
 
   /* Professional button styles */

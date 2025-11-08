@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 export const FinalCTA = () => {
   return (
     <motion.section 
-      className="relative overflow-hidden py-12 sm:py-16 md:py-20 lg:py-24 xl:py-28 bg-[image:var(--gradient-light)] dark:bg-[image:var(--gradient-dark)] z-60"
+      className="relative overflow-hidden py-12 sm:py-16 md:py-20 lg:py-24 xl:py-28 bg-transparent text-foreground dark:text-white z-60"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       viewport={{ once: true, margin: "-50px" }}
@@ -28,7 +28,7 @@ export const FinalCTA = () => {
         <div className="absolute inset-0 pointer-events-none opacity-10 bg-[repeating-linear-gradient(45deg,rgba(255,255,255,0.08)_0px,rgba(255,255,255,0.08)_2px,transparent_2px,transparent_8px)]" />
         {/* Animated gradient orbs */}
         <motion.div 
-          className="absolute -top-20 -right-20 w-40 h-40 xs:w-48 xs:h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 lg:w-80 lg:h-80 bg-[hsl(217,91%,65%)]/20 rounded-full mix-blend-overlay filter blur-3xl"
+          className="absolute -top-20 -right-20 w-40 h-40 xs:w-48 xs:h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 lg:w-80 lg:h-80 bg-[hsl(174,62%,47%)]/20 rounded-full mix-blend-overlay filter blur-3xl"
           animate={{ 
             scale: [1, 1.2, 1],
             opacity: [0.3, 0.5, 0.3]
@@ -40,7 +40,7 @@ export const FinalCTA = () => {
           }}
         />
         <motion.div 
-          className="absolute -bottom-16 -left-16 w-32 h-32 xs:w-36 xs:h-36 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-60 lg:h-60 bg-[hsl(220,90%,60%)]/25 rounded-full mix-blend-overlay filter blur-3xl"
+          className="absolute -bottom-16 -left-16 w-32 h-32 xs:w-36 xs:h-36 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-60 lg:h-60 bg-[hsl(271,76%,53%)]/25 rounded-full mix-blend-overlay filter blur-3xl"
           animate={{ 
             scale: [1.2, 1, 1.2],
             opacity: [0.4, 0.2, 0.4]
@@ -55,17 +55,17 @@ export const FinalCTA = () => {
         
         {/* Enhanced geometric patterns */}
         <motion.div 
-          className="absolute top-10 left-10 w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 border-2 border-white/25 rounded-lg"
+          className="absolute top-10 left-10 w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 border-2 border-indigo-400/25 dark:border-indigo-500/25 rounded-lg"
           animate={{ rotate: [0, 90, 180, 270, 360] }}
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
         />
         <motion.div 
-          className="absolute bottom-16 right-16 w-12 h-12 sm:w-16 sm:h-16 border-2 border-white/25 rounded-full"
+          className="absolute bottom-16 right-16 w-12 h-12 sm:w-16 sm:h-16 border-2 border-purple-400/25 dark:border-purple-500/25 rounded-full"
           animate={{ scale: [1, 1.2, 1] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
         />
-        <div className="absolute top-1/3 right-1/4 w-2 h-2 bg-white/35 rounded-full animate-pulse" />
-        <div className="absolute bottom-1/3 left-1/4 w-2 h-2 bg-white/35 rounded-full animate-pulse" style={{ animationDelay: '1s' }} />
+        <div className="absolute top-1/3 right-1/4 w-2 h-2 bg-indigo-400/35 dark:bg-indigo-500/35 rounded-full animate-pulse" />
+        <div className="absolute bottom-1/3 left-1/4 w-2 h-2 bg-purple-400/35 dark:bg-purple-500/35 rounded-full animate-pulse" style={{ animationDelay: '1s' }} />
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10">
@@ -91,7 +91,7 @@ export const FinalCTA = () => {
               >
                 <Sparkles className="w-4 h-4 sm:w-5 sm:h-5" />
               </motion.div>
-              <span className="whitespace-nowrap">Launch High‑ROI Campaigns</span>
+              <span className="whitespace-nowrap">24/7 Expert Support</span>
               <div className="w-1.5 h-1.5 xs:w-2 xs:h-2 rounded-full bg-[hsl(var(--gold))] animate-pulse"></div>
             </div>
           </motion.div>
@@ -104,10 +104,10 @@ export const FinalCTA = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
-            <span className="block drop-shadow-lg">Ready to Scale</span>
+            <span className="block drop-shadow-lg heading-navy">Ready to Elevate</span>
             <span className="relative inline-block mt-2 sm:mt-3">
-              <span className="relative z-10 text-primary drop-shadow-2xl">
-                Profitable Ads?
+              <span className="relative z-10 heading-coral drop-shadow-2xl">
+                Customer Support?
               </span>
               <motion.span 
                 className="absolute bottom-2 sm:bottom-3 left-0 w-full h-4 sm:h-5 bg-white/30 -z-0 rounded-full blur-sm"
@@ -127,7 +127,7 @@ export const FinalCTA = () => {
             transition={{ duration: 0.5, delay: 0.15 }}
           >
             <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground leading-relaxed">
-              Launch and scale cross‑channel ads with creative testing, robust tracking, and weekly optimization.
+              Transform your customer experience with professional live chat support. Available 24/7, multilingual, and seamlessly integrated.
             </p>
           </motion.div>
           
@@ -141,7 +141,7 @@ export const FinalCTA = () => {
           >
             <div className="px-4 py-2 bg-foreground/5 dark:bg-white/10 backdrop-blur-md rounded-full text-sm font-bold text-foreground dark:text-white border border-border dark:border-white/20 flex items-center gap-2">
               <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-              <span>7-Day Free Trial • No Credit Card Required</span>
+              <span>14-Day Free Trial • No Credit Card Required</span>
             </div>
           </motion.div>
 
@@ -156,7 +156,7 @@ export const FinalCTA = () => {
             <Button 
               size="lg"
               onClick={() => window.location.href = '/book-meeting'}
-              className="bg-gradient-to-r from-[hsl(var(--gold))] to-[hsl(var(--brand-blue))] text-white hover:opacity-95 group px-8 sm:px-10 py-5 sm:py-6 text-base sm:text-lg font-bold rounded-2xl shadow-[0_20px_60px_-15px_hsl(217_91%_60%/0.35),0_0_40px_hsl(217_91%_60%/0.2)] hover:shadow-[0_25px_70px_-15px_hsl(217_91%_60%/0.5),0_0_60px_hsl(217_91%_60%/0.3)] transition-all duration-300 border-0 relative overflow-hidden"
+              className="bg-gradient-to-r from-[hsl(var(--gold))] to-[hsl(var(--brand-blue))] text-white hover:opacity-95 group px-8 sm:px-10 py-5 sm:py-6 text-base sm:text-lg font-bold rounded-2xl shadow-[0_20px_60px_-15px_hsl(174_62%_47%/0.35),0_0_40px_hsl(174_62%_47%/0.2)] hover:shadow-[0_25px_70px_-15px_hsl(174_62%_47%/0.5),0_0_60px_hsl(174_62%_47%/0.3)] transition-all duration-300 border-0 relative overflow-hidden"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
               <span className="relative flex items-center gap-2">
@@ -179,7 +179,7 @@ export const FinalCTA = () => {
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.4, delay: 0.3 }}
           >
-            Join 300+ teams scaling with data‑driven ad playbooks.
+            Join 500+ businesses delivering exceptional customer experiences.
           </motion.p>
         </motion.div>
       </div>

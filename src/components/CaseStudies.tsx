@@ -28,60 +28,60 @@ interface CaseStudy {
 const caseStudies: CaseStudy[] = [
   {
     id: 1,
-    title: "Scaling DTC with PMAX + UGC on Meta",
+    title: "E-commerce Brand Boosts Sales 45% with Live Chat",
     company: "Luxe Beauty Co.",
-    industry: "DTC Beauty",
-    challenge: "Rising CPAs on Meta and stagnating Google Search. Needed fresh creative and broader reach without tanking ROAS.",
-    solution: "UGC creative testing on Meta (hooks/angles) + PMAX asset groups by theme. Weekly optimization with budget guardrails and GA4 validation.",
+    industry: "E-commerce Beauty",
+    challenge: "High cart abandonment rates and customers leaving without purchasing. Needed real-time engagement to answer questions and close sales.",
+    solution: "Implemented 24/7 live chat with proactive invitations on product pages and checkout. Trained agents on product knowledge and sales techniques.",
     results: [
-      { metric: "ROAS", value: "3.4x", description: "Blended across Meta/Google" },
-      { metric: "CPA", value: "-29%", description: "Cost per purchase" },
-      { metric: "Spend", value: "+65%", description: "Scaled budget profitably" },
-      { metric: "Time", value: "8 wks", description: "From audit to scale" }
+      { metric: "Sales", value: "+45%", description: "Increase in conversions" },
+      { metric: "Cart Abandon", value: "-38%", description: "Reduction in abandonment" },
+      { metric: "CSAT", value: "96%", description: "Customer satisfaction" },
+      { metric: "Time", value: "4 wks", description: "From launch to results" }
     ],
-    testimonial: "The weekly cadence and creative testing unlocked scale without sacrificing ROAS.",
+    testimonial: "Live chat transformed our customer experience. Sales increased dramatically and customers love the instant support.",
     testimonialAuthor: "Emma Rodriguez",
     testimonialRole: "Founder, Luxe Beauty Co.",
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=500&fit=crop",
-    stats: { mainResult: "3.4x ROAS", timeframe: "8 weeks", seoFocus: "Meta + PMAX" }
+    stats: { mainResult: "+45% Sales", timeframe: "4 weeks", seoFocus: "Live Chat" }
   },
   {
     id: 2,
-    title: "B2B Pipeline: LinkedIn + Search Capture",
+    title: "SaaS Company Reduces Support Costs by 60%",
     company: "Peak Performance",
-    industry: "B2B Services",
-    challenge: "Expensive leads on LinkedIn and poor MQL quality from forms. Needed pipeline growth at lower blended CAC.",
-    solution: "ABM audience layers on LinkedIn with thought‑leadership + high‑intent Google Search. CRO tweaks and attribution clean‑up in GA4/GTM.",
+    industry: "B2B SaaS",
+    challenge: "Overwhelming support ticket volume and long response times leading to customer churn. Support costs were unsustainable.",
+    solution: "Deployed AI-powered chat with smart routing and multilingual support. Created comprehensive knowledge base with instant answers for common issues.",
     results: [
-      { metric: "CAC", value: "-32%", description: "Blended across channels" },
-      { metric: "SQLs", value: "+58%", description: "Sales‑qualified leads" },
-      { metric: "Conv.", value: "+41%", description: "Lead to opp" },
-      { metric: "Time", value: "6 wks", description: "From launch to impact" }
+      { metric: "Cost", value: "-60%", description: "Support cost reduction" },
+      { metric: "Response", value: "30 sec", description: "Average first response" },
+      { metric: "Resolution", value: "+72%", description: "First-contact resolution" },
+      { metric: "Churn", value: "-28%", description: "Customer churn rate" }
     ],
-    testimonial: "Quality leads finally. The ABM + Search combo changed our pipeline overnight.",
+    testimonial: "ChatSupport Pro revolutionized our support operations. Costs down, satisfaction up, and our team is more productive.",
     testimonialAuthor: "David Chen",
     testimonialRole: "CEO, Peak Performance",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=500&fit=crop",
-    stats: { mainResult: "-32% CAC", timeframe: "6 weeks", seoFocus: "LinkedIn + Search" }
+    stats: { mainResult: "-60% Costs", timeframe: "6 weeks", seoFocus: "AI Chat" }
   },
   {
     id: 3,
-    title: "Unlocking Incremental Lift with TikTok + Snapchat",
+    title: "Global Retailer Expands to 30+ Languages",
     company: "CloudFlow",
-    industry: "SaaS",
-    challenge: "Search was tapped out; needed incremental volume. Unsure how to measure lift across new social channels.",
-    solution: "TikTok + Snapchat creatives with weekly iterations, event mapping, and platform/GA4 lift studies. Budget rules and holdout tests.",
+    industry: "Retail",
+    challenge: "Expanding internationally but couldn't provide native language support. Losing customers due to language barriers.",
+    solution: "Implemented multilingual chat support with native speakers across 30+ languages. 24/7 coverage with cultural training for all agents.",
     results: [
-      { metric: "Lift", value: "+22%", description: "Incremental signups" },
-      { metric: "CPA", value: "-18%", description: "After optimization" },
-      { metric: "Output", value: "3x", description: "Creative iterations" },
-      { metric: "Time", value: "5 wks", description: "From test to scale" }
+      { metric: "Markets", value: "+15", description: "New countries served" },
+      { metric: "Revenue", value: "+89%", description: "International sales" },
+      { metric: "CSAT", value: "94%", description: "Global satisfaction" },
+      { metric: "Time", value: "8 wks", description: "Full deployment" }
     ],
-    testimonial: "We found real incremental volume instead of cannibalizing Search.",
+    testimonial: "Breaking language barriers opened up massive growth opportunities. Our international customers finally feel understood.",
     testimonialAuthor: "Marco Schneider",
-    testimonialRole: "VP Marketing, CloudFlow",
+    testimonialRole: "VP Global Operations, CloudFlow",
     image: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=500&fit=crop",
-    stats: { mainResult: "+22% Lift", timeframe: "5 weeks", seoFocus: "TikTok + Snapchat" }
+    stats: { mainResult: "+89% Revenue", timeframe: "8 weeks", seoFocus: "Multilingual" }
   }
 ];
 
@@ -93,7 +93,7 @@ export const CaseStudies = () => {
   return (
     <motion.section
       id="case-studies"
-      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-gradient-to-b from-background via-muted/10 to-background"
+      className="relative py-8 sm:py-10 md:py-12 lg:py-14 bg-transparent text-foreground dark:text-white"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -112,10 +112,10 @@ export const CaseStudies = () => {
             Success Stories
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 text-foreground dark:text-white">
-            Ad Campaign Success Stories
+            Real Results from <span className="heading-coral">Growth Teams</span>
           </h2>
           <p className="text-sm sm:text-base md:text-lg lg:text-xl text-muted-foreground max-w-3xl leading-relaxed">
-            See how we scaled profitably across Google, Meta, TikTok, Snapchat, LinkedIn, and X with creative testing, robust tracking, and weekly optimization.
+            See how businesses transformed their customer experience and boosted conversions with our professional live chat support solutions.
           </p>
         </motion.div>
 
@@ -135,7 +135,7 @@ export const CaseStudies = () => {
                 stiffness: 100,
                 damping: 20
               }}
-              className="group relative bg-card/80 backdrop-blur-sm border border-[hsl(215,32%,91%)] dark:border-border/40 rounded-2xl overflow-hidden hover:border-[hsl(var(--gold))]/60 dark:hover:border-[hsl(var(--gold))]/60 hover:shadow-[0_25px_70px_-15px_hsl(217_91%_60%/0.35),0_0_35px_hsl(217_91%_60%/0.15)] dark:hover:shadow-[0_25px_70px_-15px_rgba(59,130,246,0.3),0_0_35px_rgba(59,130,246,0.1)] transition-all duration-300 cursor-pointer w-full hover:-translate-y-1"
+              className="group relative bg-white dark:bg-indigo-950/40 border border-slate-200 dark:border-indigo-800/30 text-foreground dark:text-white rounded-2xl overflow-hidden hover:border-indigo-500 dark:hover:border-indigo-600 hover:shadow-[0_12px_35px_-10px_rgba(2,6,23,0.15)] dark:hover:shadow-[0_25px_70px_-15px_rgba(99,102,241,0.4),0_0_35px_rgba(99,102,241,0.2)] transition-all duration-300 cursor-pointer w-full hover:-translate-y-1"
               onClick={() => navigate(`/case-study/${study.id}`)}
               whileHover={{ 
                 y: -6, 
